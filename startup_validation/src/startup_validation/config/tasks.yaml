@@ -1,0 +1,68 @@
+competitor_research_task:
+  description: >
+    Conduct a thorough competitor analysis for the startup idea:
+    - Identify direct and indirect competitors
+    - Analyze their strengths, weaknesses, pricing, positioning, and offerings
+    - Highlight gaps and opportunities in the market
+
+    Startup Idea:
+    {startup_idea}
+  expected_output: >
+    A structured competitor analysis report including:
+    - A list of relevant competitors
+    - Their strengths and weaknesses
+    - How the startup idea differentiates itself
+    - Potential opportunities to exploit
+
+  agent: competitor_researcher
+
+risk_analysis_task:
+  description: >
+    Identify potential risks associated with the startup idea:
+    - Market risks
+    - Operational risks
+    - Financial risks
+    - Technological risks
+    - Legal or compliance risks
+
+    Startup Idea:
+    {startup_idea}
+  expected_output: >
+    A comprehensive risk report describing each major risk, why it exists,
+    its potential impact, and suggestions for mitigation.
+  agent: risk_analyst
+
+feasibility_validation_task:
+  description: >
+    Evaluate the feasibility of the startup idea based on:
+    - Required resources
+    - Market demand
+    - Potential user adoption
+    - Time-to-market
+    - Financial feasibility
+
+    Use insights from competitor research and risk analysis.
+
+    Startup Idea:
+    {startup_idea}
+  expected_output: >
+    A feasibility assessment that clearly states whether the idea is
+    high, medium, or low feasibility, with a justification.
+  agent: feasibility_checker
+
+business_strategy_task:
+  description: >
+    Using all previous reports, generate strategic recommendations to
+    strengthen the startup idea.
+
+    Your final answer MUST:
+    - Summarize key competitor insights
+    - Incorporate relevant risks
+    - Use the feasibility assessment
+    - Provide actionable improvements to the business model
+    - Suggest next steps for the student entrepreneur
+
+  expected_output: >
+    A strategic improvement report containing at least 5 concrete
+    recommendations and a proposed next-steps roadmap.
+  agent: business_strategist
